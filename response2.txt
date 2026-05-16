@@ -1,0 +1,6 @@
+5
+documents/doc1.txt 0.1388
+documents/doc6.txt 0.0269
+documents/doc4.txt 0.0161
+documents/doc7.txt 0.0062
+documents/doc3.txt 0.0038

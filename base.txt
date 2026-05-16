@@ -1,0 +1,6 @@
+documents/doc1.txt
+documents/doc3.txt
+documents/doc4.txt
+documents/doc6.txt
+documents/doc7.txt
+documents/doc8.txt
